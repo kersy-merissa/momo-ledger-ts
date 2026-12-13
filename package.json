@@ -1,0 +1,21 @@
+{
+  "name": "momo-ledger-ts",
+  "version": "1.0.0",
+  "description": "Converting a mobile-money ledger CLI from JavaScript to strict TypeScript.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kersy-merissa/momo-ledger-ts.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/kersy-merissa/momo-ledger-ts/issues"
+  },
+  "homepage": "https://github.com/kersy-merissa/momo-ledger-ts#readme"
+}
