@@ -4,7 +4,7 @@
   "description": "Converting a mobile-money ledger CLI from JavaScript to strict TypeScript.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "start": "tsx src/cli.ts",
     "web": "tsx src/server.ts"
@@ -24,6 +24,7 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "tsx": "^4.23.16",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12"
   }
 }
