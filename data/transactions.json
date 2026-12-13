@@ -1,0 +1,8 @@
+{
+  "owner": "me",
+  "balance": 44900,
+  "transactions": [
+    { "id": "1", "date": "2026-12-01T09:00:00.000Z", "fee": 0, "type": "receive", "amount": 50000, "contact": "Aline" },
+    { "id": "2", "date": "2026-12-02T14:30:00.000Z", "fee": 100, "type": "send", "amount": 5000, "contact": "Eric" }
+  ]
+}
