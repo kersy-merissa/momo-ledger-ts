@@ -6,7 +6,7 @@
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "start": "tsx src/cli.ts",
+    "start": "node init && tsx src/cli.ts",
     "web": "tsx src/server.ts"
   },
   "repository": {
@@ -23,6 +23,8 @@
   "homepage": "https://github.com/kersy-merissa/momo-ledger-ts#readme",
   "devDependencies": {
     "@types/node": "^26.6.12",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vitest": "^4.1.12"
