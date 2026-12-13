@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "typecheck": "tsc --noEmit",
-    "start": "tsx src/cli.ts"
+    "start": "tsx src/cli.ts",
+    "web": "tsx src/server.ts"
   },
   "repository": {
     "type": "git",
